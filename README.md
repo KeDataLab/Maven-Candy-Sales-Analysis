@@ -75,11 +75,11 @@ Key engineering challenges resolved in T-SQL:
 ### Page 1: Executive Sales & Margin Performance
 Focuses on company revenue, profit margins, monthly sales trajectories, and target achievement by product line.
 
-![Executive Sales & Margin Performance](https://raw.githubusercontent.com/KeDataLab/Candy-Sales-Analysis/main/Images/Overview.png)
+![Executive Sales & Margin Performance](https://github.com/KeDataLab/Maven-Candy-Sales-Analysis/blob/main/Images/Overview.png)
 
 ---
 
 ### Page 2: Logistics Efficiency & Supply Chain Operations
 Analyzes operational cost distribution, fulfillment preferences, average order values, and order volume density across US states.
 
-![Logistics Efficiency & Supply Chain Operations](https://raw.githubusercontent.com/KeDataLab/Candy-Sales-Analysis/main/Images/Logistics.png)
+![Logistics Efficiency & Supply Chain Operations](https://github.com/KeDataLab/Maven-Candy-Sales-Analysis/blob/main/Images/cost.png)
